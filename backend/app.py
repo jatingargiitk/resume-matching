@@ -138,7 +138,7 @@ def analyze_resume_with_gemini(resume_text: str, job_matches: list) -> Dict[str,
         {json.dumps(job_matches, indent=2)}
 
         Analyze each job match and provide:
-        1. A match score (0-100) based ONLY on concrete skills and qualifications
+        1. A match score (0-100) based ONLY on concrete skills and qualifications and experience
         2. List of matching skills found in both resume and job requirements
         3. List of specific technical or professional skills needed for the role that are not evident in the resume
         4. A brief, objective explanation focusing on skill alignment
